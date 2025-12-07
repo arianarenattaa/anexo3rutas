@@ -1,0 +1,1321 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ANEXO - Guía de Becas Específicas 2025-2026</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Work+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #1a365d;
+            --secondary: #d4af37;
+            --accent: #c05746;
+            --light: #f7f3e9;
+            --text: #2d3748;
+            --text-light: #718096;
+            --success: #48bb78;
+            --warning: #ed8936;
+            --danger: #f56565;
+        }
+
+        body {
+            font-family: 'Work Sans', sans-serif;
+            background: linear-gradient(135deg, #f7f3e9 0%, #e8dcc4 100%);
+            color: var(--text);
+            padding: 40px 20px;
+            line-height: 1.7;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            padding: 60px;
+            box-shadow: 0 25px 80px rgba(0, 0, 0, 0.15);
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 48px;
+            color: var(--primary);
+            font-weight: 900;
+            text-align: center;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        .subtitle {
+            font-size: 22px;
+            color: var(--accent);
+            text-align: center;
+            margin-bottom: 40px;
+            font-weight: 600;
+        }
+
+        h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 36px;
+            color: var(--primary);
+            font-weight: 700;
+            margin: 50px 0 25px 0;
+            padding-bottom: 15px;
+            border-bottom: 3px solid var(--secondary);
+        }
+
+        h3 {
+            font-family: 'Work Sans', sans-serif;
+            font-size: 24px;
+            color: var(--accent);
+            font-weight: 700;
+            margin: 30px 0 15px 0;
+        }
+
+        h4 {
+            font-family: 'Work Sans', sans-serif;
+            font-size: 20px;
+            color: var(--primary);
+            font-weight: 600;
+            margin: 20px 0 12px 0;
+        }
+
+        p {
+            font-size: 18px;
+            margin-bottom: 15px;
+        }
+
+        .alert-box {
+            background: linear-gradient(135deg, var(--danger), #e53e3e);
+            color: white;
+            padding: 30px;
+            border-radius: 12px;
+            margin: 30px 0;
+            font-size: 20px;
+            text-align: center;
+            border: 4px solid #c53030;
+        }
+
+        .alert-box strong {
+            font-size: 24px;
+            display: block;
+            margin-bottom: 15px;
+        }
+
+        .scholarship-card {
+            background: #f7fafc;
+            border-left: 5px solid var(--secondary);
+            padding: 25px;
+            margin: 20px 0;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+        }
+
+        .scholarship-card:hover {
+            transform: translateX(5px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+        }
+
+        .scholarship-card.urgent {
+            border-left-color: var(--danger);
+            background: #fff5f5;
+        }
+
+        .scholarship-card.january {
+            border-left-color: var(--warning);
+            background: #fffaf0;
+        }
+
+        .scholarship-card.continuous {
+            border-left-color: var(--success);
+            background: #f0fff4;
+        }
+
+        .scholarship-title {
+            font-size: 22px;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 10px;
+        }
+
+        .scholarship-meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin: 15px 0;
+        }
+
+        .meta-tag {
+            background: var(--primary);
+            color: white;
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .meta-tag.value {
+            background: var(--success);
+        }
+
+        .meta-tag.deadline {
+            background: var(--danger);
+        }
+
+        .meta-tag.type {
+            background: var(--accent);
+        }
+
+        ul {
+            margin: 15px 0 15px 25px;
+        }
+
+        li {
+            font-size: 17px;
+            margin-bottom: 10px;
+        }
+
+        .link-button {
+            display: inline-block;
+            background: var(--accent);
+            color: white;
+            padding: 12px 25px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            margin-top: 15px;
+            transition: all 0.3s ease;
+        }
+
+        .link-button:hover {
+            background: #a04839;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 15px rgba(192, 87, 70, 0.3);
+        }
+
+        .profile-box {
+            background: linear-gradient(135deg, var(--primary), #2c5282);
+            color: white;
+            padding: 25px;
+            border-radius: 12px;
+            margin: 20px 0;
+        }
+
+        .profile-box h4 {
+            color: var(--secondary);
+            margin-top: 0;
+        }
+
+        .profile-box ul {
+            margin-top: 10px;
+        }
+
+        .profile-box li {
+            color: white;
+        }
+
+        .toc {
+            background: #edf2f7;
+            padding: 30px;
+            border-radius: 12px;
+            margin: 30px 0;
+        }
+
+        .toc h3 {
+            margin-top: 0;
+            color: var(--primary);
+        }
+
+        .toc ul {
+            list-style: none;
+            margin: 0;
+        }
+
+        .toc li {
+            padding: 8px 0;
+        }
+
+        .toc a {
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .toc a:hover {
+            color: var(--primary);
+            padding-left: 10px;
+        }
+
+        .emoji {
+            font-size: 24px;
+            margin-right: 8px;
+        }
+
+        strong {
+            color: var(--primary);
+            font-weight: 700;
+        }
+
+        .warning-box {
+            background: rgba(237, 137, 54, 0.1);
+            border-left: 4px solid var(--warning);
+            padding: 20px 25px;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+
+        .success-box {
+            background: rgba(72, 187, 120, 0.1);
+            border-left: 4px solid var(--success);
+            padding: 20px 25px;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+
+        .red-flag {
+            background: #fff5f5;
+            border: 2px solid var(--danger);
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 8px;
+        }
+
+        .red-flag h4 {
+            color: var(--danger);
+            margin-top: 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            font-size: 16px;
+        }
+
+        th {
+            background: var(--primary);
+            color: white;
+            padding: 12px;
+            text-align: left;
+            font-weight: 600;
+        }
+
+        td {
+            padding: 12px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        tr:hover {
+            background: rgba(212, 175, 55, 0.05);
+        }
+
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: var(--accent);
+            color: white;
+            padding: 15px 20px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        .back-to-top:hover {
+            background: var(--primary);
+            transform: translateY(-3px);
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 30px 20px;
+            }
+
+            h1 {
+                font-size: 32px;
+            }
+
+            h2 {
+                font-size: 28px;
+            }
+
+            .scholarship-meta {
+                flex-direction: column;
+            }
+        }
+
+        .intro-box {
+            background: linear-gradient(135deg, var(--secondary), #c4a033);
+            color: white;
+            padding: 40px;
+            border-radius: 15px;
+            margin: 30px 0;
+            text-align: center;
+        }
+
+        .intro-box h3 {
+            color: white;
+            margin-top: 0;
+        }
+
+        .intro-box p {
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>ANEXO - GUÍA DE BECAS ESPECÍFICAS</h1>
+        <div class="subtitle">Clase 3: El Tesoro - Tu Plan de Acción<br>Becas Reales 2025-2026 con Deadlines Exactos</div>
+
+        <div class="intro-box">
+            <h3>📚 CÓMO USAR ESTA GUÍA</h3>
+            <p>Este anexo complementa la <strong>Presentación Principal (Clase 3)</strong>.</p>
+            <p>Aquí encontrarás ejemplos específicos de becas REALES con:</p>
+            <ul style="list-style: none; margin: 20px 0;">
+                <li>✅ Nombres exactos de programas</li>
+                <li>✅ Fechas de cierre precisas</li>
+                <li>✅ Valores monetarios</li>
+                <li>✅ Perfiles ideales para aplicar</li>
+                <li>✅ Links directos (marcados como 🔗)</li>
+            </ul>
+            <p style="margin-top: 20px;"><strong>IMPORTANTE:</strong> Usa esta guía JUNTO con tu calendario de 90 días de la presentación principal.</p>
+        </div>
+
+        <!-- TABLA DE CONTENIDOS -->
+        <div class="toc" id="toc">
+            <h3>📑 ÍNDICE - SALTA A TU SECCIÓN</h3>
+            <ul>
+                <li><a href="#urgentes">🔥 BECAS URGENTES - Cierran Diciembre 2025</a></li>
+                <li><a href="#enero">⭐ BECAS ENERO 2026 - Ventana de Oro (15 enero)</a></li>
+                <li><a href="#continuas">🔄 BECAS CONTINUAS - Aplica Todo el Año</a></li>
+                <li><a href="#por-perfil">👤 BECAS POR PERFIL - Encuentra la Tuya</a></li>
+                <li><a href="#calendario">📅 CALENDARIO INTEGRADO 90 DÍAS</a></li>
+                <li><a href="#matriz">📊 MATRIZ DE DECISIÓN - Elige tus 5 Becas</a></li>
+                <li><a href="#red-flags">⚠️ RED FLAGS - Evita Estafas</a></li>
+                <li><a href="#recursos">📚 RECURSOS FINALES</a></li>
+            </ul>
+        </div>
+
+        <!-- SECCIÓN 1: BECAS URGENTES DICIEMBRE -->
+        <section id="urgentes">
+            <h2><span class="emoji">🔥</span> BECAS URGENTES - CIERRAN DICIEMBRE 2025</h2>
+            
+            <div class="alert-box">
+                <strong>⚠️ ATENCIÓN: Estas becas cierran en los PRÓXIMOS 10 DÍAS</strong>
+                Si tu perfil está 80%+ listo, estas son oportunidades REALES cerrando AHORA
+            </div>
+
+            <h3>CIERRA 15 DICIEMBRE 2025</h3>
+
+            <div class="scholarship-card urgent">
+                <div class="scholarship-title">1. PEO INTERNATIONAL PEACE SCHOLARSHIP</div>
+                <div class="scholarship-meta">
+                    <span class="meta-tag deadline">Cierre: 15 DIC 2025</span>
+                    <span class="meta-tag value">Valor: US$12,500/año</span>
+                    <span class="meta-tag type">Solo Mujeres</span>
+                    <span class="meta-tag">USA/Canadá</span>
+                </div>
+                
+                <p><strong>Inversión:</strong> ONGs/Fundaciones (Red de mujeres apoyando mujeres)</p>
+                <p><strong>Para quién:</strong> Mujeres con maestría/doctorado en USA/Canadá</p>
+                
+                <h4>Perfil Ideal:</h4>
+                <ul>
+                    <li>Promedio 3.0+</li>
+                    <li>Proyecto que beneficie mujeres/comunidades</li>
+                    <li>Ya admitida en universidad USA/Canadá</li>
+                </ul>
+                
+                <div class="success-box">
+                    <strong>Por qué aplicar:</strong> Solo mujeres = 50% menos competencia que becas generales
+                </div>
+                
+                <a href="#" class="link-button">🔗 Aplicar aquí</a>
+            </div>
+
+            <div class="scholarship-card urgent">
+                <div class="scholarship-title">2. MASTER OF GLOBAL AFFAIRS - NOTRE DAME</div>
+                <div class="scholarship-meta">
+                    <span class="meta-tag deadline">Cierre: 15 DIC 2025</span>
+                    <span class="meta-tag value">Beca completa + US$2,000/mes</span>
+                    <span class="meta-tag">USA</span>
+                </div>
+                
+                <p><strong>Inversión:</strong> Universidad (valores católicos progresistas)</p>
+                <p><strong>Para quién:</strong> Experiencia desarrollo/paz/justicia social</p>
+                
+                <h4>Perfil Ideal:</h4>
+                <ul>
+                    <li>GPA 3.0+</li>
+                    <li>2+ años experiencia en campo</li>
+                    <li>Compromiso con justicia social</li>
+                </ul>
+                
+                <div class="success-box">
+                    <strong>Por qué aplicar:</strong> 60-70% de admitidos reciben beca completa (!)
+                </div>
+                
+                <a href="#" class="link-button">🔗 Aplicar aquí</a>
+            </div>
+
+            <h3>CIERRA 18 DICIEMBRE 2025</h3>
+
+            <div class="scholarship-card urgent">
+                <div class="scholarship-title">3. WWF RUSSELL E. TRAIN & FONSECA</div>
+                <div class="scholarship-meta">
+                    <span class="meta-tag deadline">Cierre: 18 DIC 2025</span>
+                    <span class="meta-tag value">US$30,000/año × 2-3 años</span>
+                    <span class="meta-tag type">Conservación</span>
+                </div>
+                
+                <p><strong>Inversión:</strong> ONG temática (conservación ambiental)</p>
+                <p><strong>Para quién:</strong> Experiencia REAL conservación (no solo académica)</p>
+                
+                <h4>Perfil Ideal:</h4>
+                <ul>
+                    <li>Trabajo de campo documentado</li>
+                    <li>Impacto medible con números</li>
+                    <li>Compromiso retorno región</li>
+                </ul>
+                
+                <div class="warning-box">
+                    <strong>⚠️ CRÍTICO:</strong> WWF valora NÚMEROS. "Trabajé conservación" < "Restauré 50 hectáreas, aumenté población ave 40%"
+                </div>
+                
+                <div class="success-box">
+                    <strong>Por qué aplicar:</strong> Cuota regional Latam, probabilidad 20-25%
+                </div>
+                
+                <a href="#" class="link-button">🔗 Aplicar aquí</a>
+            </div>
+
+            <div class="warning-box">
+                <p><strong>Acción HOY:</strong></p>
+                <p>Si cumples requisitos → aplica antes del 15-18 dic</p>
+                <p>Si no → Enfócate en ENERO (ventana de oro 15 enero)</p>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 2: BECAS ENERO 2026 -->
+        <section id="enero">
+            <h2><span class="emoji">⭐</span> BECAS ENERO 2026 - VENTANA DE ORO</h2>
+            
+            <div class="alert-box">
+                <strong>✨ EL 15 DE ENERO 2026 ES LA FECHA MÁS IMPORTANTE DEL AÑO BECARIO</strong>
+                ¿Por qué? 40+ becas universitarias cierran este día (mayoría Europa + Asia)
+            </div>
+
+            <h3>GRUPO 1: SUECIA (Las Más Accesibles)</h3>
+
+            <div class="scholarship-card january">
+                <div class="scholarship-title">4. UPPSALA UNIVERSITY SCHOLARSHIPS</div>
+                <div class="scholarship-meta">
+                    <span class="meta-tag deadline">Cierre: 15 ENE admisión / 1 FEB beca</span>
+                    <span class="meta-tag value">100% matrícula</span>
+                    <span class="meta-tag">Suecia</span>
+                </div>
+                
+                <p><strong>Inversión:</strong> Universidad top (ranking global)</p>
+                <p><strong>Para quién:</strong> GPA 3.0+, sin experiencia laboral requerida</p>
+                
+                <h4>Perfil Ideal:</h4>
+                <ul>
+                    <li>Excelencia académica</li>
+                    <li>Propósito claro</li>
+                    <li>Recién egresados bienvenidos</li>
+                </ul>
+                
+                <div class="success-box">
+                    <strong>Por qué aplicar:</strong> Proceso simple, tasa éxito 15-20%
+                </div>
+                
+                <a href="#" class="link-button">🔗 Aplicar aquí</a>
+            </div>
+
+            <div class="scholarship-card january">
+                <div class="scholarship-title">5. LUND UNIVERSITY GLOBAL SCHOLARSHIPS</div>
+                <div class="scholarship-meta">
+                    <span class="meta-tag deadline">Cierre: 15 ENE 2026</span>
+                    <span class="meta-tag value">Becas totales y parciales</span>
+                    <span class="meta-tag">Suecia</span>
+                </div>
+                
+                <p><strong>Inversión:</strong> Universidad (diversidad internacional)</p>
+                <p><strong>Para quién:</strong> Todos los niveles académicos</p>
+                
+                <a href="#" class="link-button">🔗 Aplicar aquí</a>
+            </div>
+
+            <div class="scholarship-card january">
+                <div class="scholarship-title">6. STOCKHOLM UNIVERSITY MASTER'S SCHOLARSHIPS</div>
+                <div class="scholarship-meta">
+                    <span class="meta-tag deadline">Cierre: 15 ENE 2026</span>
+                    <span class="meta-tag value">100% matrícula</span>
+                    <span class="meta-tag">Suecia</span>
+                </div>
+                
+                <a href="#" class="link-button">🔗 Aplicar aquí</a>
+            </div>
+
+            <div class="scholarship-card january">
+                <div class="scholarship-title">7. GOTHENBURG UNIVERSITY (AXEL ADLER)</div>
+                <div class="scholarship-meta">
+                    <span class="meta-tag deadline">Cierre: 15 ENE 2026</span>
+                    <span class="meta-tag value">100% matrícula</span>
+                    <span class="meta-tag">Suecia</span>
+                </div>
+                
+                <a href="#" class="link-button">🔗 Aplicar aquí</a>
+            </div>
+
+            <div class="scholarship-card january">
+                <div class="scholarship-title">8. KTH ROYAL INSTITUTE</div>
+                <div class="scholarship-meta">
+                    <span class="meta-tag deadline">Cierre: 15 ENE 2026</span>
+                    <span class="meta-tag value">100% matrícula</span>
+                    <span class="meta-tag type">Tecnología/STEM</span>
+                    <span class="meta-tag">Suecia</span>
+                </div>
+                
+                <p><strong>Para quién:</strong> Ingeniería, tecnología, STEM</p>
+                
+                <a href="#" class="link-button">🔗 Aplicar aquí</a>
+            </div>
+
+            <div class="success-box">
+                <strong>ESTRATEGIA SUECIA:</strong> Puedes aplicar a MÚLTIPLES universidades suecas con UN SOLO proceso base. Maximiza tus probabilidades.
+            </div>
+
+            <h3>GRUPO 2: FINLANDIA</h3>
+
+            <div class="scholarship-card january">
+                <div class="scholarship-title">9. AALTO UNIVERSITY</div>
+                <div class="scholarship-meta">
+                    <span class="meta-tag deadline">Cierre: 1 DIC 2025 - 2 ENE 2026</span>
+                    <span class="meta-tag value">Becas totales y parciales</span>
+                    <span class="meta-tag type">Arte, Negocios, Ingeniería</span>
+                    <span class="meta-tag">Finlandia</span>
+                </div>
+                
+                <a href="#" class="link-button">🔗 Aplicar aquí</a>
+            </div>
+
+            <div class="scholarship-card january">
+                <div class="scholarship-title">10. HELSINKI UNIVERSITY</div>
+                <div class="scholarship-meta">
+                    <span class="meta-tag deadline">Cierre: 2-16 ENE 2026</span>
+                    <span class="meta-tag value">Becas completas/parciales</span>
+                    <span class="meta-tag">Finlandia</span>
+                </div>
+                
+                <a href="#" class="link-button">🔗 Aplicar aquí</a>
+            </div>
+
+            <div class="scholarship-card january">
+                <div class="scholarship-title">11. UNIVERSITY OF EASTERN FINLAND</div>
+                <div class="scholarship-meta">
+                    <span class="meta-tag deadline">Cierre: 7-21 ENE 2026</span>
+                    <span class="meta-tag value">Becas totales/parciales</span>
+                    <span class="meta-tag">Finlandia</span>
+                </div>
+                
+                <a href="#" class="link-button">🔗 Aplicar aquí</a>
+            </div>
+
+            <div class="scholarship-card january">
+                <div class="scholarship-title">12. HANKEN SCHOOL OF ECONOMICS</div>
+                <div class="scholarship-meta">
+                    <span class="meta-tag deadline">Cierre: 7-21 ENE 2026</span>
+                    <span class="meta-tag value">Becas con/sin estipendio</span>
+                    <span class="meta-tag type">Negocios/Economía</span>
+                    <span class="meta-tag">Finlandia</span>
+                </div>
+                
+                <a href="#" class="link-button">🔗 Aplicar aquí</a>
+            </div>
+
+            <h3>GRUPO 3: SINGAPUR (Alta Calidad, Buen Funding)</h3>
+
+            <div class="scholarship-card january">
+                <div class="scholarship-title">13. NUS RESEARCH SCHOLARSHIPS</div>
+                <div class="scholarship-meta">
+                    <span class="meta-tag deadline">Cierre: 1 o 15 DIC/ENE</span>
+                    <span class="meta-tag value">Beca completa + S$2,000-3,500/mes</span>
+                    <span class="meta-tag">Singapur</span>
+                </div>
+                
+                <p><strong>Inversión:</strong> Universidad top Asia</p>
+                <p><strong>Para quién:</strong> Maestría/PhD investigación, GPA 3.5+</p>
+                
+                <h4>Perfil Ideal:</h4>
+                <ul>
+                    <li>Experiencia laboratorio/investigación</li>
+                    <li>GPA 3.5+ requerido</li>
+                    <li>Publicaciones (opcional pero ayuda)</li>
+                </ul>
+                
+                <div class="success-box">
+                    <strong>Por qué aplicar:</strong> Tasa aceptación 15-20% (mejor que UK/USA top)
+                </div>
+                
+                <a href="#" class="link-button">🔗 Aplicar aquí</a>
+            </div>
+
+            <div class="scholarship-card january">
+                <div class="scholarship-title">14. LEE KUAN YEW SCHOOL OF PUBLIC POLICY</div>
+                <div class="scholarship-meta">
+                    <span class="meta-tag deadline">Cierre: 10-30 DIC 2025</span>
+                    <span class="meta-tag value">Beca completa + estipendio</span>
+                    <span class="meta-tag type">Políticas Públicas</span>
+                    <span class="meta-tag">Singapur</span>
+                </div>
+                
+                <p><strong>Inversión:</strong> Gobierno Singapur (políticas públicas Asia)</p>
+                <p><strong>Para quién:</strong> 2+ años sector público/policy</p>
+                
+                <h4>Perfil Ideal:</h4>
+                <ul>
+                    <li>Experiencia gobierno</li>
+                    <li>Pensamiento analítico</li>
+                    <li>Interés en Asia</li>
+                </ul>
+                
+                <a href="#" class="link-button">🔗 Aplicar aquí</a>
+            </div>
+
+            <h3>GRUPO 4: HOLANDA (Programas en Inglés, Accesibles)</h3>
+
+            <div class="scholarship-card january">
+                <div class="scholarship-title">15. TU DELFT JUSTUS & LOUISE VAN EFFEN</div>
+                <div class="scholarship-meta">
+                    <span class="meta-tag deadline">Cierre: 1 DIC 2025 ⚠️ YA PASÓ</span>
+                    <span class="meta-tag value">€30,000 (matrícula + estadía)</span>
+                    <span class="meta-tag type">Ingeniería/Arquitectura</span>
+                    <span class="meta-tag">Holanda</span>
+                </div>
+                
+                <p><strong>Para quién:</strong> Ingeniería, arquitectura, diseño</p>
+                
+                <div class="warning-box">
+                    <strong>⚠️ Ya cerró este ciclo - Guarda para próximo año</strong>
+                </div>
+                
+                <a href="#" class="link-button">🔗 Info para próximo año</a>
+            </div>
+
+            <div class="scholarship-card january">
+                <div class="scholarship-title">16. LEIDEN EXCELLENCE (LEXS)</div>
+                <div class="scholarship-meta">
+                    <span class="meta-tag deadline">Cierre: 1 FEB 2026</span>
+                    <span class="meta-tag value">Hasta €19,000 anuales</span>
+                    <span class="meta-tag">Holanda</span>
+                </div>
+                
+                <a href="#" class="link-button">🔗 Aplicar aquí</a>
+            </div>
+
+            <div class="scholarship-card january">
+                <div class="scholarship-title">17. RADBOUD SCHOLARSHIP</div>
+                <div class="scholarship-meta">
+                    <span class="meta-tag deadline">Cierre: 31 ENE admisión / 14 FEB beca</span>
+                    <span class="meta-tag value">Reduce matrícula a €2,695</span>
+                    <span class="meta-tag">Holanda</span>
+                </div>
+                
+                <p><strong>Ahorro:</strong> De €18,000 a solo €2,695</p>
+                
+                <a href="#" class="link-button">🔗 Aplicar aquí</a>
+            </div>
+
+            <div class="scholarship-card january">
+                <div class="scholarship-title">18. VU FELLOWSHIP PROGRAMME</div>
+                <div class="scholarship-meta">
+                    <span class="meta-tag deadline">Cierre: 1 NOV 2025 - 1 FEB 2026</span>
+                    <span class="meta-tag value">Beca académica completa</span>
+                    <span class="meta-tag">Holanda</span>
+                </div>
+                
+                <a href="#" class="link-button">🔗 Aplicar aquí</a>
+            </div>
+
+            <div class="scholarship-card january">
+                <div class="scholarship-title">19. AMSTERDAM MERIT SCHOLARSHIP</div>
+                <div class="scholarship-meta">
+                    <span class="meta-tag deadline">Cierre: 15 ENE 2026</span>
+                    <span class="meta-tag value">Equivalente a matrícula</span>
+                    <span class="meta-tag">Holanda</span>
+                </div>
+                
+                <a href="#" class="link-button">🔗 Aplicar aquí</a>
+            </div>
+
+            <div class="scholarship-card january">
+                <div class="scholarship-title">20. MAASTRICHT HOLLAND HIGH POTENTIAL</div>
+                <div class="scholarship-meta">
+                    <span class="meta-tag deadline">Cierre: 1 FEB 2026</span>
+                    <span class="meta-tag value">Beca completa sin pasaje</span>
+                    <span class="meta-tag">Holanda</span>
+                </div>
+                
+                <a href="#" class="link-button">🔗 Aplicar aquí</a>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 3: BECAS CONTINUAS -->
+        <section id="continuas">
+            <h2><span class="emoji">🔄</span> BECAS CONTINUAS - TU RED DE SEGURIDAD</h2>
+            
+            <p style="font-size: 20px; margin-bottom: 30px;">Estas becas NO tienen deadline único. Puedes aplicar TODO EL AÑO o tienen múltiples ventanas.</p>
+
+            <h3>GRUPO 1: FUNDACIONES ALEMANAS (Activismo > Promedio)</h3>
+
+            <div class="scholarship-card continuous">
+                <div class="scholarship-title">21. HEINRICH BÖLL FOUNDATION</div>
+                <div class="scholarship-meta">
+                    <span class="meta-tag deadline">Cierre: 1 MAR / 1 SEP</span>
+                    <span class="meta-tag value">€861-1,400/mes + matrícula</span>
+                    <span class="meta-tag type">Activismo</span>
+                    <span class="meta-tag">Alemania</span>
+                </div>
+                
+                <p><strong>Inversión:</strong> Fundación política verde</p>
+                <p><strong>Para quién:</strong> Activistas, compromiso social demostrable</p>
+                
+                <h4>Perfil Ideal:</h4>
+                <ul>
+                    <li>GPA 3.0+ (no perfecto necesario)</li>
+                    <li>Activismo REAL documentado</li>
+                    <li>Compromiso con ecología, derechos humanos, feminismo, justicia</li>
+                </ul>
+                
+                <div class="success-box">
+                    <strong>Por qué aplicar:</strong> Valoran CORAZÓN tanto como cerebro. GPA 2.8-3.2 con activismo fuerte > GPA 3.8 sin compromiso social.
+                </div>
+                
+                <a href="#" class="link-button">🔗 Aplicar aquí</a>
+            </div>
+
+            <div class="scholarship-card continuous">
+                <div class="scholarship-title">22. ROSA LUXEMBURG FOUNDATION</div>
+                <div class="scholarship-meta">
+                    <span class="meta-tag deadline">Cierre: 1 OCT / 1 ABR</span>
+                    <span class="meta-tag value">Beca completa</span>
+                    <span class="meta-tag type">Justicia Social</span>
+                    <span class="meta-tag">Alemania</span>
+                </div>
+                
+                <p><strong>Inversión:</strong> Fundación política izquierda</p>
+                <p><strong>Para quién:</strong> Compromiso justicia social, transformación</p>
+                
+                <a href="#" class="link-button">🔗 Aplicar aquí</a>
+            </div>
+
+            <div class="scholarship-card continuous">
+                <div class="scholarship-title">23. FRIEDRICH EBERT FOUNDATION</div>
+                <div class="scholarship-meta">
+                    <span class="meta-tag deadline">Continuo (post-admisión)</span>
+                    <span class="meta-tag value">Beca completa</span>
+                    <span class="meta-tag type">Socialdemocracia</span>
+                    <span class="meta-tag">Alemania</span>
+                </div>
+                
+                <p><strong>Para quién:</strong> Valores democráticos, justicia social</p>
+                
+                <a href="#" class="link-button">🔗 Aplicar aquí</a>
+            </div>
+
+            <div class="scholarship-card continuous">
+                <div class="scholarship-title">24. KONRAD ADENAUER FOUNDATION</div>
+                <div class="scholarship-meta">
+                    <span class="meta-tag deadline">Cierre: 15 JUL</span>
+                    <span class="meta-tag value">Beca completa</span>
+                    <span class="meta-tag type">Democracia Cristiana</span>
+                    <span class="meta-tag">Alemania</span>
+                </div>
+                
+                <p><strong>Para quién:</strong> Valores democráticos, compromiso social</p>
+                
+                <a href="#" class="link-button">🔗 Aplicar aquí</a>
+            </div>
+
+            <h3>GRUPO 2: ALEMANIA UNIVERSITARIO</h3>
+
+            <div class="scholarship-card continuous">
+                <div class="scholarship-title">25. DAAD EPOS (Profesionales Desarrollo)</div>
+                <div class="scholarship-meta">
+                    <span class="meta-tag deadline">AGO 2025 - ENE 2026</span>
+                    <span class="meta-tag value">€934/mes + matrícula</span>
+                    <span class="meta-tag type">Profesionales</span>
+                    <span class="meta-tag">Alemania</span>
+                </div>
+                
+                <p><strong>Inversión:</strong> Gobierno alemán</p>
+                <p><strong>Para quién:</strong> 2+ años experiencia laboral REQUERIDO</p>
+                
+                <h4>Perfil Ideal:</h4>
+                <ul>
+                    <li>Mid-career (25-35 años típico)</li>
+                    <li>Proyecto retorno país</li>
+                    <li>Experiencia laboral > GPA perfecto</li>
+                </ul>
+                
+                <div class="success-box">
+                    <strong>Por qué aplicar:</strong> GPA 2.6 con 5 años experiencia laboral fuerte puede ganar sobre GPA 3.8 sin experiencia.
+                </div>
+                
+                <a href="#" class="link-button">🔗 Aplicar aquí</a>
+            </div>
+
+            <div class="scholarship-card continuous">
+                <div class="scholarship-title">26. DEUTSCHLANDSTIPENDIUM</div>
+                <div class="scholarship-meta">
+                    <span class="meta-tag deadline">Varía por universidad</span>
+                    <span class="meta-tag value">€300/mes</span>
+                    <span class="meta-tag">Alemania</span>
+                </div>
+                
+                <p><strong>Para quién:</strong> Estudiantes ya en Alemania o admitidos</p>
+                
+                <a href="#" class="link-button">🔗 Aplicar aquí</a>
+            </div>
+
+            <div class="scholarship-card continuous">
+                <div class="scholarship-title">27. SBW BERLIN SCHOLARSHIP</div>
+                <div class="scholarship-meta">
+                    <span class="meta-tag deadline">Continuo (sug. 1 ENE / 1 JUL)</span>
+                    <span class="meta-tag value">Beca completa</span>
+                    <span class="meta-tag">Alemania</span>
+                </div>
+                
+                <p><strong>Para quién:</strong> Excelencia + compromiso social</p>
+                
+                <a href="#" class="link-button">🔗 Aplicar aquí</a>
+            </div>
+
+            <h3>GRUPO 3: OPCIONES ONLINE/ACCESIBLES</h3>
+
+            <div class="scholarship-card continuous">
+                <div class="scholarship-title">28. UNIVERSITY OF THE PEOPLE (USA Online)</div>
+                <div class="scholarship-meta">
+                    <span class="meta-tag deadline">5 periodos/año</span>
+                    <span class="meta-tag value">Educación gratuita (~$200/curso)</span>
+                    <span class="meta-tag type">100% Online</span>
+                    <span class="meta-tag">USA</span>
+                </div>
+                
+                <p><strong>Inversión:</strong> Universidad sin fines de lucro</p>
+                <p><strong>Para quién:</strong> Cualquiera, flexible</p>
+                <p><strong>Períodos:</strong> Sep, Nov, Ene, Abr, Jun</p>
+                
+                <a href="#" class="link-button">🔗 Aplicar aquí</a>
+            </div>
+
+            <h3>GRUPO 4: BECAS MUJER (Competencia 50% Menor)</h3>
+
+            <div class="scholarship-card continuous">
+                <div class="scholarship-title">29. LAIDLAW WOMEN'S BUSINESS EDUCATION</div>
+                <div class="scholarship-meta">
+                    <span class="meta-tag deadline">Varía por escuela</span>
+                    <span class="meta-tag value">Hasta £50,000 (~US$62,000)</span>
+                    <span class="meta-tag type">Solo Mujeres MBA</span>
+                </div>
+                
+                <p><strong>Inversión:</strong> Fundación pro mujeres en negocios</p>
+                <p><strong>Para quién:</strong> Mujeres MBA en 4 escuelas: Oxford Saïd, UCLA Anderson, Berkeley Haas, Smurfit</p>
+                
+                <h4>Perfil Ideal:</h4>
+                <ul>
+                    <li>Track record superar expectativas workplace</li>
+                    <li>Liderazgo demostrado</li>
+                </ul>
+                
+                <a href="#" class="link-button">🔗 Aplicar aquí</a>
+            </div>
+
+            <div class="scholarship-card continuous">
+                <div class="scholarship-title">30. FORTÉ MBA FELLOWSHIPS</div>
+                <div class="scholarship-meta">
+                    <span class="meta-tag deadline">OCT-FEB típico</span>
+                    <span class="meta-tag value">Hasta US$100K</span>
+                    <span class="meta-tag type">Solo Mujeres MBA</span>
+                </div>
+                
+                <p><strong>Inversión:</strong> Consorcio empresas + universidades</p>
+                <p><strong>Para quién:</strong> Mujeres MBA en 63 escuelas (USA, Canadá, Europa)</p>
+                
+                <h4>Perfil Ideal:</h4>
+                <ul>
+                    <li>3-7 años experiencia</li>
+                    <li>Liderazgo workplace</li>
+                </ul>
+                
+                <div class="success-box">
+                    <strong>Por qué aplicar:</strong> 30-40% mujeres en top schools reciben algo. Competencia automáticamente 50% menor que becas generales.
+                </div>
+                
+                <a href="#" class="link-button">🔗 Aplicar aquí</a>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 4: BECAS POR PERFIL -->
+        <section id="por-perfil">
+            <h2><span class="emoji">👤</span> BECAS POR PERFIL - ENCUENTRA LA TUYA</h2>
+            
+            <p style="font-size: 20px; margin-bottom: 30px;">Usa esta sección para identificar rápidamente qué becas son ideales para TU perfil específico.</p>
+
+            <div class="profile-box">
+                <h4>SI ERES: RECIÉN EGRESADO (Sin experiencia laboral)</h4>
+                <p><strong>Tus becas ideales:</strong></p>
+                <ul>
+                    <li>✅ Uppsala, Lund, Stockholm (Suecia) - GPA 3.0+</li>
+                    <li>✅ Helsinki, Aalto (Finlandia) - Excelencia académica</li>
+                    <li>✅ NUS Research (Singapur) - Si tienes experiencia investigación</li>
+                    <li>✅ ANSO-CAS (China) - Ciencias, menos competencia</li>
+                    <li>✅ Deutschlandstipendium (Alemania) - Ya admitido universidad</li>
+                </ul>
+                <p><strong>Fechas críticas:</strong> 15 enero 2026</p>
+            </div>
+
+            <div class="profile-box">
+                <h4>SI ERES: PROFESIONAL (2-5 años experiencia)</h4>
+                <p><strong>Tus becas ideales:</strong></p>
+                <ul>
+                    <li>✅ DAAD EPOS (Alemania) - Valora experiencia práctica</li>
+                    <li>✅ Chevening (UK) - 2+ años REQUERIDO, liderazgo</li>
+                    <li>✅ Eiffel (Francia) - Menores 30/35 años</li>
+                    <li>✅ Lee Kuan Yew School (Singapur) - Experiencia sector público</li>
+                    <li>✅ Notre Dame MGA (USA) - Desarrollo/paz/justicia</li>
+                </ul>
+                <p><strong>Fechas críticas:</strong> Variable, mayoría nov-feb</p>
+            </div>
+
+            <div class="profile-box">
+                <h4>SI ERES: ACTIVISTA/PERFIL SOCIAL</h4>
+                <p><strong>Tus becas ideales:</strong></p>
+                <ul>
+                    <li>✅ Heinrich Böll (Alemania) - GPA 3.0+ suficiente, activismo crítico</li>
+                    <li>✅ Rosa Luxemburg (Alemania) - Justicia social</li>
+                    <li>✅ WWF (Conservación) - Experiencia campo ambiental</li>
+                    <li>✅ PEO (Solo mujeres) - Proyecto beneficie mujeres</li>
+                </ul>
+                <p><strong>Fechas críticas:</strong> Continuas (1 marzo, 1 sept típico)</p>
+            </div>
+
+            <div class="profile-box">
+                <h4>SI ERES: MUJER</h4>
+                <p><strong>Tus becas EXCLUSIVAS:</strong></p>
+                <ul>
+                    <li>✅ PEO Peace Scholarship - 15 dic</li>
+                    <li>✅ Forté MBA - 50% competencia vs general</li>
+                    <li>✅ Laidlaw Women's Business - Solo 4 escuelas, alta probabilidad</li>
+                    <li>✅ Google Women Techmakers - Tech/CS</li>
+                </ul>
+                <p><strong>Ventaja:</strong> Automáticamente 50% menos competencia</p>
+            </div>
+
+            <div class="profile-box">
+                <h4>SI ERES: LGBTQ+</h4>
+                <p><strong>Tus becas EXCLUSIVAS:</strong></p>
+                <ul>
+                    <li>✅ ROMBA Fellowship - MBA, +70 escuelas USA</li>
+                    <li>✅ Heinrich Böll - Fundación pro-diversidad</li>
+                </ul>
+                <p><strong>Ventaja:</strong> Pool mucho más pequeño, probabilidades triplican</p>
+            </div>
+
+            <div class="profile-box">
+                <h4>SI ERES: ÁREA TECH/STEM</h4>
+                <p><strong>Tus becas ideales:</strong></p>
+                <ul>
+                    <li>✅ Google Scholarships - Diversidad en tech</li>
+                    <li>✅ NUS (Singapur) - Investigación STEM</li>
+                    <li>✅ KTH Royal Institute (Suecia) - Ingeniería</li>
+                    <li>✅ TU Delft (Holanda) - Tecnología</li>
+                    <li>✅ Innopolis University (Rusia) - IT, robótica</li>
+                </ul>
+            </div>
+
+            <div class="profile-box">
+                <h4>SI TIENES: GPA 3.5+ (Excelencia académica)</h4>
+                <p><strong>Tus becas ideales:</strong></p>
+                <ul>
+                    <li>✅ Oxford Clarendon - Top 1% mundial</li>
+                    <li>✅ Cambridge Gates - Élite global</li>
+                    <li>✅ Stanford Knight-Hennessy - Líderes mundiales</li>
+                    <li>✅ NUS President's - Top Asia</li>
+                </ul>
+                <p><strong>Nota:</strong> Estas son ASPIRACIONALES (categoría A). Combina con B y C.</p>
+            </div>
+
+            <div class="profile-box">
+                <h4>SI TIENES: GPA 2.5-3.0 (Promedio OK, no perfecto)</h4>
+                <p><strong>No te descalifiques. Estas becas valoran EXPERIENCIA:</strong></p>
+                <ul>
+                    <li>✅ DAAD EPOS - Experiencia > GPA</li>
+                    <li>✅ Heinrich Böll - Activismo > notas perfectas</li>
+                    <li>✅ WWF - Trabajo campo > teoría</li>
+                    <li>✅ Fundaciones alemanas - Compromiso > promedio</li>
+                </ul>
+                <p><strong>Mensaje:</strong> Tu historia + experiencia pueden compensar GPA no perfecto.</p>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 5: CALENDARIO INTEGRADO -->
+        <section id="calendario">
+            <h2><span class="emoji">📅</span> CALENDARIO INTEGRADO 90 DÍAS CON BECAS REALES</h2>
+            
+            <p style="font-size: 20px; margin-bottom: 30px;">Usa este calendario para integrar las becas específicas con tu plan de 90 días de la presentación principal.</p>
+
+            <h3>SEMANA 1-2 (Hoy - 21 Diciembre 2025)</h3>
+            <div class="warning-box">
+                <h4>Acción:</h4>
+                <ul>
+                    <li>✅ Investiga TUS 5 becas de esta lista</li>
+                    <li>✅ Clasifica A/B/C según tu perfil</li>
+                </ul>
+                
+                <h4>Decisión urgente:</h4>
+                <ul>
+                    <li>🔥 ¿Aplico a WWF (cierra 18 dic)?</li>
+                    <li>🔥 ¿Aplico a PEO o Notre Dame (cierra 15 dic)?</li>
+                    <li>SI NO → Enfócate en ENERO</li>
+                </ul>
+            </div>
+
+            <h3>SEMANA 3-4 (22 Dic - 4 Enero 2026)</h3>
+            <div class="success-box">
+                <h4>Acción:</h4>
+                <ul>
+                    <li>✅ CV perfecto (2 versiones)</li>
+                    <li>✅ Carta base (párrafos 1-3, 6-7)</li>
+                    <li>✅ Contacta recomendadores</li>
+                </ul>
+                
+                <h4>Prepara para:</h4>
+                <p>📅 <strong>15 ENERO 2026 - Suecia</strong> (40+ becas cierran este día)</p>
+            </div>
+
+            <h3>SEMANA 5-7 (5 Enero - 25 Enero 2026)</h3>
+            <div class="success-box">
+                <h4>Acción:</h4>
+                <ul>
+                    <li>✅ Personaliza cartas para TUS 5 becas</li>
+                    <li>✅ Aplica a becas cerrando enero:
+                        <ul>
+                            <li>15 ene: Uppsala, Lund, Stockholm, KTH, Gothenburg, Helsinki</li>
+                            <li>21 ene: American University Emerging Leader</li>
+                            <li>31 ene: ANSO-CAS China, Radboud Holanda</li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+
+            <h3>SEMANA 8-12 (26 Enero - 28 Febrero 2026)</h3>
+            <div class="success-box">
+                <h4>Acción - Becas febrero:</h4>
+                <ul>
+                    <li>✅ 1 feb: Leiden, VU Fellowship, Perimeter Physics</li>
+                    <li>✅ 15 feb: Science@Leuven, Tec de Monterrey</li>
+                    <li>✅ 28 feb: VLIR-UOS Bélgica, Lingnan Hong Kong</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 6: MATRIZ DE DECISIÓN -->
+        <section id="matriz">
+            <h2><span class="emoji">📊</span> MATRIZ DE DECISIÓN - ¿CUÁLES SON TUS 5?</h2>
+            
+            <div class="warning-box">
+                <h4>EJERCICIO PRÁCTICO: Escribe tus 5 becas seleccionadas</h4>
+                <p><strong>Formato:</strong></p>
+                <ol>
+                    <li>[Nombre beca] - [Categoría A/B/C] - [Deadline]</li>
+                    <li>[Nombre beca] - [Categoría A/B/C] - [Deadline]</li>
+                    <li>[Nombre beca] - [Categoría A/B/C] - [Deadline]</li>
+                    <li>[Nombre beca] - [Categoría A/B/C] - [Deadline]</li>
+                    <li>[Nombre beca] - [Categoría A/B/C] - [Deadline]</li>
+                </ol>
+            </div>
+
+            <h3>Ejemplo de Matriz Completa:</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Beca</th>
+                        <th>Categoría</th>
+                        <th>Deadline</th>
+                        <th>País</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Oxford Clarendon</td>
+                        <td>A (Aspiracional)</td>
+                        <td>7 enero</td>
+                        <td>UK</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Uppsala University</td>
+                        <td>B (Realista)</td>
+                        <td>15 enero</td>
+                        <td>Suecia</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Lund University</td>
+                        <td>B (Realista)</td>
+                        <td>15 enero</td>
+                        <td>Suecia</td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Heinrich Böll</td>
+                        <td>C (Segura)</td>
+                        <td>1 marzo</td>
+                        <td>Alemania</td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>SBW Berlin</td>
+                        <td>C (Segura)</td>
+                        <td>Continua</td>
+                        <td>Alemania</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>Verificación de tu Matriz:</h3>
+            <ul class="checklist" style="list-style: none; font-size: 18px;">
+                <li>✅ ¿Tienes 1 A + 2-3 B + 1-2 C?</li>
+                <li>✅ ¿Diversificaste regiones? (No todas Europa, o todas UK)</li>
+                <li>✅ ¿Diversificaste deadlines? (No todas enero 15)</li>
+                <li>✅ ¿Todas son 80%+ match con tu perfil?</li>
+            </ul>
+        </section>
+
+        <!-- SECCIÓN 7: RED FLAGS -->
+        <section id="red-flags">
+            <h2><span class="emoji">⚠️</span> RED FLAGS - BECAS QUE NO ESTÁN EN ESTA LISTA</h2>
+            
+            <p style="font-size: 20px; margin-bottom: 30px;">Si encuentras una beca que NO está en esta guía, verifica los siguientes puntos antes de aplicar:</p>
+
+            <div class="red-flag">
+                <h4>RED FLAG #1: "Paga $500 para aplicar"</h4>
+                <p>❌ <strong>ESTAFA.</strong> Becas reales NO cobran por aplicar. Universidades pueden cobrar application fee ($50-100), pero la BECA nunca cobra.</p>
+            </div>
+
+            <div class="red-flag">
+                <h4>RED FLAG #2: "Beca 100% aprobada en 24 horas"</h4>
+                <p>❌ <strong>ESTAFA.</strong> Procesos reales tardan semanas o meses. Nadie aprueba becas en 24 horas.</p>
+            </div>
+
+            <div class="red-flag">
+                <h4>RED FLAG #3: "Solo necesitas llenar formulario, sin documentos"</h4>
+                <p>❌ <strong>Sospechoso.</strong> Becas reales SIEMPRE requieren: CV, cartas de motivación, transcripts, recomendaciones.</p>
+            </div>
+
+            <div class="red-flag">
+                <h4>RED FLAG #4: Universidad sin acreditación verificable</h4>
+                <p>❌ Googlea: "[nombre universidad] accreditation" y verifica en sitios oficiales de acreditación del país.</p>
+            </div>
+
+            <div class="red-flag">
+                <h4>RED FLAG #5: "Beca 20%" cuando matrícula es €20,000</h4>
+                <p>⚠️ Ahorras €4,000 pero pagas €16,000 + €10,000 vida = €26,000. No es beca útil si no tienes esos recursos. Busca becas 80-100%.</p>
+            </div>
+
+            <div class="success-box">
+                <h4>✅ REGLA DE ORO:</h4>
+                <p>Si suena raro, pregunta en grupo WhatsApp. Verificamos juntos. Es mejor preguntar que perder tiempo o dinero en estafas.</p>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 8: RECURSOS FINALES -->
+        <section id="recursos">
+            <h2><span class="emoji">📚</span> RECURSOS FINALES - ENLACES DIRECTOS</h2>
+            
+            <p style="font-size: 20px; margin-bottom: 30px;">Todo lo necesario en UN solo lugar:</p>
+
+            <h3>📊 BASE DE DATOS COMPLETA</h3>
+            <div class="success-box">
+                <p><strong>113 becas posgrado + 43 pregrado</strong></p>
+                <p>Link Google Sheet: [Será enviado por WhatsApp]</p>
+                <p><strong>Incluye:</strong> Nombre, país, valor, área, deadline, requisitos, link directo</p>
+            </div>
+
+            <h3>📝 TEMPLATES DESCARGABLES</h3>
+            <div class="success-box">
+                <ul>
+                    <li>CV Europass: [Link]</li>
+                    <li>CV Resume USA: [Link]</li>
+                    <li>Carta motivación estructura: [Link]</li>
+                    <li>Email recomendadores: [Link]</li>
+                    <li>Checklist pre-envío: [Link]</li>
+                </ul>
+            </div>
+
+            <h3>🎯 CALENDARIO 90 DÍAS DESCARGABLE</h3>
+            <div class="success-box">
+                <ul>
+                    <li>PDF con fechas exactas: [Link]</li>
+                    <li>Google Calendar importable: [Link]</li>
+                </ul>
+            </div>
+
+            <h3>📚 LECTURAS COMPLEMENTARIAS</h3>
+            <div class="success-box">
+                <ul>
+                    <li>Guía Europass oficial: europa.eu/europass</li>
+                    <li>DAAD database: daad.de</li>
+                    <li>Study in Sweden: studyinsweden.se</li>
+                    <li>Erasmus Mundus catalogue: [Link]</li>
+                </ul>
+            </div>
+
+            <h3>💬 GRUPO DE WHATSAPP</h3>
+            <div class="success-box">
+                <p><strong>Únete aquí:</strong> [Link será compartido]</p>
+                <ul>
+                    <li>Preguntas diarias respondidas</li>
+                    <li>Updates de deadlines</li>
+                    <li>Comunidad 400+ becarios</li>
+                </ul>
+            </div>
+
+            <h3>🎓 PROGRAMA BECAS TRIPLE IMPACTO</h3>
+            <div class="warning-box">
+                <p><strong>Si quieres acompañamiento 1-1:</strong></p>
+                <p>Link de inscripción: <strong>arianarenatta.org</strong></p>
+                <p>Email: <strong>arianarenatta2024@gmail.com</strong></p>
+                <p>Instagram: <strong>@arianarenatta</strong></p>
+            </div>
+        </section>
+
+        <div style="margin-top: 80px; padding: 40px; background: linear-gradient(135deg, var(--primary), #2c5282); color: white; border-radius: 15px; text-align: center;">
+            <h2 style="color: var(--secondary); margin-bottom: 20px;">¡Tu Beca Te Está Esperando!</h2>
+            <p style="font-size: 22px; margin-bottom: 15px;">Ahora tienes el mapa completo.</p>
+            <p style="font-size: 22px; margin-bottom: 15px;">Tienes ejemplos específicos.</p>
+            <p style="font-size: 22px; margin-bottom: 15px;">Tienes fechas exactas.</p>
+            <p style="font-size: 28px; font-weight: 700; margin-top: 30px; color: var(--secondary);">Solo tienes que ir a buscarla.</p>
+            <p style="font-size: 20px; margin-top: 30px;">Con todo mi cariño y belief en ti,<br><strong>Ariana Renatta</strong></p>
+        </div>
+
+    </div>
+
+    <a href="#toc" class="back-to-top">↑ Volver al Índice</a>
+
+</body>
+</html>
